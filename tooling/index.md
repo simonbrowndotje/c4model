@@ -14,6 +14,7 @@ For design sessions, you might find a whiteboard or flip chart paper better for 
 - Who are the diagram authors, and how technical are they?
 - Who is the diagram audience, and how will they access the diagrams/documentation?
 - Diagramming or modelling?
+- Strict/standard C4 or flexible abstractions?
 - A "drag and drop" UI or "diagrams as code"?
 - Data stored in git next to your source code or stored in the tool/cloud service?
 - Easy to diff source to use in pull requests?
@@ -24,6 +25,8 @@ For design sessions, you might find a whiteboard or flip chart paper better for 
 - Cloud or self-hosted?
 - Short-lived or long-lived documentation?
 - Team only diagramming or enterprise-wide modelling?
+
+The following tools provide support for creating software architecture diagrams using the C4 model.
 
 <div>
     <table style="width: 100%">
@@ -71,7 +74,7 @@ Please [get in touch](mailto:hello@architectis.je?subject=[C4%20model]%20Paid%20
     .toolingName {
         font-size: 120%;
     }
-    .toolingSource {
+    .toolingSource, .toolingExample {
         font-size: 80%;
     }
     .hidden {
@@ -155,6 +158,7 @@ Please [get in touch](mailto:hello@architectis.je?subject=[C4%20model]%20Paid%20
             url: 'https://docs.structurizr.com',
             source: 'https://github.com/structurizr/structurizr',
             description: 'The original tool designed to support the C4 model - models as code, manual layout, AI friendly.',
+            example: 'https://playground.structurizr.com/?src=https://docs.structurizr.com/example/workspace.json',
             logo: 'structurizr.png',
             modelling: true,
             boost: true
@@ -311,6 +315,16 @@ Please [get in touch](mailto:hello@architectis.je?subject=[C4%20model]%20Paid%20
             logo: undefined,
             modelling: false,
             boost: false
+        },
+        {
+            name: 'Squinch',
+            url: 'https://squinch.cc/',
+            source: 'https://github.com/jquatier/squinch',
+            description: 'A skill for AI coding agents that draws clean, professional architecture diagrams as code: real cloud icons, zoomable from the landscape down to one service, exported as SVG, PNG or interactive HTML.',
+            example: 'https://squinch.cc/playground/#file=c4-model',
+            logo: undefined,
+            modelling: true,
+            boost: false
         }
     ];
 
@@ -357,6 +371,13 @@ Please [get in touch](mailto:hello@architectis.je?subject=[C4%20model]%20Paid%20
                 html += '<div class="toolingSource"><a href="';
                 html += tool.source;
                 html += '" target="_blank">Source code</a>';
+                html += '</div>';
+            }
+            
+            if (tool.example) {
+                html += '<div class="toolingExample"><a href="';
+                html += tool.example;
+                html += '" target="_blank">Example</a>';
                 html += '</div>';
             }
             
