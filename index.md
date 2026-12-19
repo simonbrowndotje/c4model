@@ -18,15 +18,15 @@ The C4 model is an easy to learn, developer friendly approach to software archit
 
 <table style="text-align: center">
 <tr>
-<td width="50%">
+<td style="width: 66%; border: none;">
 <iframe src="https://www.youtube-nocookie.com/embed/x2-rSnhpw0g" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 <br />
 <b>Visualising software architecture with the C4 model</b>
 <br />
 Recorded at "Agile on the Beach 2019", July 2019
 </td>
-<td width="50%">
-<a href="https://www.oreilly.com/library/view/the-c4-model/9798341660113/"><img src="/images/book.png" /></a>
+<td style="width: 34%; border: none;">
+<a href="/book"><img src="/images/book-en.png" style="border: 1px solid gray;"/></a>
 <br />
 <b>The C4 model</b>
 <br />Simon Brown
