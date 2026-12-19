@@ -169,7 +169,7 @@ Please [get in touch](mailto:hello@architectis.je?subject=[C4%20model]%20Paid%20
             source: 'https://github.com/lonely-lockley/archinsight',
             description: 'Archinsight implements an architecture-as-code approach, following the principles based on the C4 model. Its core feature is the Insight language, which simplifies architectural descriptions and frees architects from excessive visualization details. Insight emphasizes clarity, conciseness, and simplicity tailored to C4 diagrams.',
             logo: undefined,
-            modelling: false
+            modelling: true
         },
         {
             name: 'BAC4 Standalone',
