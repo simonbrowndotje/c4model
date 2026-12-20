@@ -22,16 +22,22 @@ td img {
 <td>
 <img src="/images/book-en.png" />
 <br />
+The C4 Model
+<br />
 <a href="https://www.oreilly.com/library/view/the-c4-model/9798341660113/" target="_blank">O'Reilly</a> |
 <a href="https://www.ebooks.com/en-je/book/347489312/the-c4-model/simon-brown/?affId=C4M32822A0" target="_blank">eBooks.com</a>
 </td>
 <td>
 <img src="/images/book-jp.jpg" />
 <br />
+C4モデル
+<br />
 <a href="https://www.oreilly.co.jp/books/9784814401949/" target="_blank">O'Reilly</a>
 </td>
 <td>
 <img src="/images/book-ru.jpg" />
+<br />
+Модель С4
 <br />
 <a href="https://www.piter.com/product/model-s4-vizualizatsiya-programmnoy-arhitektury" target="_blank">Piter</a>
 </td>
