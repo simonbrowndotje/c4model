@@ -54,6 +54,7 @@ And here are some other resources that reference the C4 model:
 - [Open Agile Architecture™, a Standard of The Open Group](https://publications.opengroup.org/c208)
 - [Agile Architecture Modeling using the ArchiMate® Language](https://publications.opengroup.org/g20e)
 - [Martin Fowler: Building Infrastructure Platforms - Communicate your technical vision](https://martinfowler.com/articles/building-infrastructure-platform.html#CommunicateYourTechnicalVision) (Poppy Rowse and Chris Shepherd)
+- Carnegie Mellon University (CMU) Software Architectures (Spring 2026) - [Lecture 2: Setting The Context](https://www.youtube.com/watch?v=Y4Q2V6MI1oA) and [Lecture 4: Architectural Structures Part I](https://www.youtube.com/watch?v=ueVt3KXDuZs)
 
 ## Isn't the C4 model a step backwards? Why are you reinventing UML? Why not just use UML?
 
